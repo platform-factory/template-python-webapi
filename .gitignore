@@ -1,0 +1,7 @@
+__pycache__/
+.venv/
+.env
+.env.*
+# Helm makes these from Chart.yaml. Do not commit them.
+k8s/*/*/charts/
+k8s/*/*/Chart.lock
